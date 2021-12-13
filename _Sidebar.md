@@ -1,2 +1,2 @@
 * [Home](Home)
-* Another Sample Page
+* [Another Sample Wiki Page] (Wiki Sample)
